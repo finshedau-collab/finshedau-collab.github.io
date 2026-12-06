@@ -1,6 +1,6 @@
 <h1><img src="/assets/finshed-logo-primary.svg" alt="FinShed" width="280"></h1>
 
-Apps that get the job done, made in New South Wales, Australia.
+Easier Done. Simple apps made in New South Wales, Australia.
 
 ## Pots - Split Costs, No Sign-up
 
