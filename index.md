@@ -1,27 +1,17 @@
-<h1><img src="/assets/finshed-logo-primary.svg" alt="FinShed" width="280"></h1>
-
-Easier Done. Simple apps made in New South Wales, Australia.
-
-## Pots - Split Costs, No Sign-up
-
-Split trip, flatmate and family costs. No sign-up, and only one person needs the app.
-
-[Get it on Google Play](https://play.google.com/store/apps/details?id=com.finshed.pots)
-
-[Privacy policy](https://docs.google.com/document/d/e/2PACX-1vSz3W-KTdsjiV4MMGQIiDpri3DM4zrTdksRgei89r8SzDqAruvccJn3luX9pbLKw4xA3xMqPEltVSCP/pub)
-
-[Terms of use](/terms)
-
-## Loadout - Plate Calculator
-
-See which plates to load on your barbell or dumbbells, using the plates you own.
-
-[Get it on Google Play](https://play.google.com/store/apps/details?id=com.finshed.loadout)
-
-[Privacy policy](https://docs.google.com/document/d/e/2PACX-1vTgZs8NCJS6-oBKlEpaMno52hcHTOnOHU5BTHyy8gDvBumJsrswCfhOI5dMgrSilDyg1CUVoaFn1EPY/pub)
-
-[Terms of use](/terms)
-
-## Contact
-
-finshed.au@gmail.com
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>FinShed has moved to finshed.com.au</title>
+<link rel="canonical" href="https://finshed.com.au/">
+<meta http-equiv="refresh" content="0; url=https://finshed.com.au/">
+<meta name="robots" content="noindex">
+<script>location.replace("https://finshed.com.au/");</script>
+</head>
+<body>
+<p>FinShed has moved to <a href="https://finshed.com.au/">finshed.com.au</a>.</p>
+</body>
+</html>
